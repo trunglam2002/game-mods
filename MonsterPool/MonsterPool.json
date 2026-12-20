@@ -1,0 +1,9 @@
+{
+  "id": "MonsterPool",
+  "name": "Monster Pool",
+  "version": "v0.1.180-rc3",
+  "min_game_version": "0.111.1",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true
+}

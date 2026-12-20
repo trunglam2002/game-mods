@@ -1,0 +1,13 @@
+{
+  "id": "DarkWitch",
+  "name": "The Witch",
+  "author": "DarkWitch",
+  "description": "The Witch character, 90 reward cards, Dolls, Grimoire, Rituals and blood magic.",
+  "version": "v0.2.29",
+  "min_game_version": "0.111.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [{ "id": "BaseLib", "min_version": "3.4.9" }],
+  "affects_gameplay": true
+}
+
