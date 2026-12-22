@@ -1,0 +1,17 @@
+{
+  "id": "TheWitch",
+  "name": "The Witch",
+  "author": "DarkWitch",
+  "description": "Dark Witch and Light Witch. Doll Links, Rituals, Mastery and Wisps.",
+  "version": "v1.3.8-preview",
+  "min_game_version": "0.111.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.9"
+    }
+  ],
+  "affects_gameplay": true
+}
