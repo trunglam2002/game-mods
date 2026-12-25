@@ -1,0 +1,18 @@
+{
+ "fps": 24,
+ "frame_w": 467,
+ "frame_h": 540,
+ "cols": 10,
+ "idle_frames": 60,
+ "attack_frames": 28,
+ "cast_frames": 28,
+ "hurt_frames": 21,
+ "death_frames": 40,
+ "attack_hit_frame": 10,
+ "cast_release_frame": 14,
+ "feet_origin_px": [
+  191.7,
+  493.1
+ ],
+ "character_height_px": 315
+}

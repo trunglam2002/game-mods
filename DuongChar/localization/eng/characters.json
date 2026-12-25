@@ -1,0 +1,17 @@
+{
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.title": "The Sword Immortal",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.titleObject": "The Sword Immortal",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.description": "A wandering sword cultivator. He gathers spirit energy and lets his blades answer.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.cardsModifierTitle": "Sword Immortal Cards",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.cardsModifierDescription": "Sword Immortal cards now appear in rewards and shops.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.possessiveAdjective": "his",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.pronounObject": "him",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.pronounPossessive": "his",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.pronounSubject": "he",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.unlockText": "Unlocked with DuongChar mod.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.banter.alive.endTurnPing": "...the blade waits.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.banter.dead.endTurnPing": "...the path ends here.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.eventDeathPrevention": "My cultivation holds.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.goldMonologue": "Spirit stones, in another form.",
+  "DUONGCHAR-DUONG_CHAR_CHARACTER.aromaPrinciple": "[sine]Cold steel and mountain mist...[/sine]"
+}
