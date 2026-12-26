@@ -76,5 +76,9 @@
   "DUONGCHAR-TERM_NK_VOW.title": "Vow",
   "DUONGCHAR-TERM_NK_VOW.description": "Holds during your next turn. Break it and you lose 3 HP and the Vow ends. Still unbroken at the end of that turn: kept. The same Vow does not stack.",
   "DUONGCHAR-TERM_NK_HAIR.title": "Hair",
-  "DUONGCHAR-TERM_NK_HAIR.description": "Costs 0 and Retains. Copies 40% of the damage or Block of the last card that had any. It is not an Attack. You can hold 3; extra ones are lost."
+  "DUONGCHAR-TERM_NK_HAIR.description": "Costs 0 and Retains. Copies 40% of the damage or Block of the last card that had any. It is not an Attack. You can hold 3; extra ones are lost.",
+  "DUONGCHAR-TERM_ABK_RAISE.title": "Raise",
+  "DUONGCHAR-TERM_ABK_RAISE.description": "Lift the sword by one level, up to 3. Your next Attack deals 50% more damage for each level. The levels stay between turns.",
+  "DUONGCHAR-TERM_ABK_HEAVY.title": "Heavy",
+  "DUONGCHAR-TERM_ABK_HEAVY.description": "An Attack played while your sword is Raised. It uses every level, then lowers the sword."
 }
