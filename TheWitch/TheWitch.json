@@ -3,7 +3,7 @@
   "name": "The Witch",
   "author": "DarkWitch",
   "description": "Dark Witch, Light Witch and Green Witch (playtest). Doll Links, Rituals, Mastery and Sanctify.",
-  "version": "v2.0.0-preview",
+  "version": "v2.0.13",
   "min_game_version": "0.111.1",
   "has_pck": true,
   "has_dll": true,
