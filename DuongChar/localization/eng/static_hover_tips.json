@@ -80,5 +80,11 @@
   "DUONGCHAR-TERM_ABK_RAISE.title": "Raise",
   "DUONGCHAR-TERM_ABK_RAISE.description": "Lift the sword by one level, up to 3. Your next Attack deals 50% more damage for each level. The levels stay between turns.",
   "DUONGCHAR-TERM_ABK_HEAVY.title": "Heavy",
-  "DUONGCHAR-TERM_ABK_HEAVY.description": "An Attack played while your sword is Raised. It uses every level, then lowers the sword."
+  "DUONGCHAR-TERM_ABK_HEAVY.description": "An Attack played while your sword is Raised. It uses every level, then lowers the sword by 1. The first Heavy each turn also Releases a card if it had 2 or more levels.",
+  "DUONGCHAR-TERM_ABK_SWALLOW.prompt": "Choose {Amount} to [gold]Swallow[/gold].",
+  "DUONGCHAR-TERM_ABK_SWALLOW.promptUpTo": "Choose up to {MaxCount} to [gold]Swallow[/gold].",
+  "DUONGCHAR-TERM_ABK_SWALLOW.title": "Swallow",
+  "DUONGCHAR-TERM_ABK_SWALLOW.description": "Put a card into your blade. The blade holds 3 cards; when it is full, nothing more fits. A Status or Curse takes no room: it is Exhausted and you Raise 1.",
+  "DUONGCHAR-TERM_ABK_RELEASE.title": "Release",
+  "DUONGCHAR-TERM_ABK_RELEASE.description": "Play the oldest card in your blade for free. It does not use Raise and is not a Heavy. Each time, its damage and Block go up by 2 for this combat."
 }
