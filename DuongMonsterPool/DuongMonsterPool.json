@@ -1,0 +1,12 @@
+{
+  "id": "DuongMonsterPool",
+  "name": "Duong Monster Pool",
+  "author": "Duong Nguyen",
+  "description": "3D monsters. Act 2: Living Colossus, The Unbowed Sovereign, The Hollow Hunger, The Gate Warden, The Hollow Monarch. Act 3: The Inevitable, The Last Sky, The Rift Sovereign, The Bound God.",
+  "version": "0.6.0",
+  "min_game_version": "0.111.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
