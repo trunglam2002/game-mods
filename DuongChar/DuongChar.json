@@ -1,9 +1,9 @@
 {
   "id": "DuongChar",
-  "name": "The Sword Immortal (DuongChar)",
+  "name": "DuongChar",
   "author": "Duong Nguyen",
-  "description": "The Sword Immortal: cultivate the Meridian Wheel (prototype).",
-  "version": "0.53.2-abyssal",
+  "description": "Adds six playable characters: Song Kiếm, Wukong, Abyssal Knight, Aether, Core and Striker.",
+  "version": "0.74.0-aether",
   "min_game_version": "0.111.0",
   "has_pck": true,
   "has_dll": true,
