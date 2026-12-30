@@ -1,0 +1,17 @@
+{
+  "id": "VeilDancer",
+  "name": "Veil Dancer",
+  "author": "MummyLab",
+  "description": "Playable character with her own 90 cards and 53 hand-drawn moves.",
+  "version": "v0.12.0",
+  "min_game_version": "0.111.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}
